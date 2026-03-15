@@ -1,0 +1,17 @@
+{
+  "orders": [
+    {
+      "order_id": "O001",
+      "customer": {
+        "id": "C001",
+        "name": "John Doe",
+        "email": "john@example.com"
+      },
+      "items": [
+        {"product_id": "P001", "name": "Laptop", "price": 999.99, "quantity": 1},
+        {"product_id": "P002", "name": "Mouse", "price": 25.99, "quantity": 2}
+      ],
+      "shipping_address": "123 Main St, Springfield, IL"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+SGName,Port,AllowedIP
+launch-wizard-5,80,0.0.0.0/0
+launch-wizard-5,22,0.0.0.0/0
+launch-wizard-5,443,0.0.0.0/0
+launch-wizard-4,80,0.0.0.0/0
+launch-wizard-4,22,0.0.0.0/0
+launch-wizard-4,443,0.0.0.0/0
+launch-wizard-2,80,0.0.0.0/0
+launch-wizard-2,22,0.0.0.0/0
+launch-wizard-2,443,0.0.0.0/0
+launch-wizard-3,22,0.0.0.0/0

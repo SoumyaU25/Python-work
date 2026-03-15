@@ -1,0 +1,5 @@
+IAMRoleName,PolicyName
+Aryan-SSO,AdministratorAccess
+AWSCloudFormationStackSetAdministrationRole,AdministratorAccess
+Soumya_Admin_SSO,AdministratorAccess
+Soumya_CLI_Admin,AdministratorAccess
